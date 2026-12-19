@@ -1,0 +1,34 @@
+{
+    "shadowing": {
+        "type": 0,
+        "name": "shadowing",
+        "x": 0,
+        "y": 0,
+        "width": 2048,
+        "height": 2048,
+        "uniformnames": [],
+        "url": "https://localhost:8080/assets/renderer/shadowing/program.shadowing.glsl"
+    },
+    "lighting": {
+        "type": 1,
+        "name": "lighting",
+        "x": 0,
+        "y": 0,
+        "width": 1374,
+        "height": 719,
+        "uniformnames": [],
+        "url": "https://localhost:8080/assets/renderer/lighting/program.lighting.glsl"
+    },
+    "displaying": {
+        "x": 0,
+        "y": 0,
+        "width": 1374,
+        "height": 719        
+    },
+    "rendering": {
+        "x": 0,
+        "y": 0,
+        "width": 1374,
+        "height": 719       
+    }
+}
