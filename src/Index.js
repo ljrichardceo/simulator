@@ -986,6 +986,7 @@ export class BaseSimulator {
     }
     launch() {
         RAPIER.init().then(() => {
+            console.debug(RAPIER);
             let launcher = document.getElementById("launcher");
             let button = document.getElementById("button");
             button.addEventListener("click", (event) => {
