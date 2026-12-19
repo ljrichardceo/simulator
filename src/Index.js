@@ -813,16 +813,16 @@ export class BaseSimulator {
         window.core.dom.copyright.style.display = "none";
         Promise.all([
             Promise.all([
-                BaseCamera.load("/assets/cameras/camera.overhead.json"),
-                BaseLight.load("/assets/lights/light.gracecathedral.json"),
-                BaseUser.load("/assets/users/user.default.json"),
-                BaseTerrain.load("/assets/models/terrain/model.terrain.glb"),
-                BaseMale.load("/assets/models/male/model.male.glb"),
+                BaseCamera.load("./assets/cameras/camera.overhead.json"),
+                BaseLight.load("./assets/lights/light.gracecathedral.json"),
+                BaseUser.load("./assets/users/user.default.json"),
+                BaseTerrain.load("./assets/models/terrain/model.terrain.glb"),
+                BaseMale.load("./assets/models/male/model.male.glb"),
             ]),
             Promise.all([
-                BaseDebugging.load(BaseGlsl.ONSCREEN_MODE, BaseGlsl.COLOR_TYPE, "/assets/renderer/debugging/program.debugging.glsl"),
-                BaseShadowing.load(BaseGlsl.OFFSCREEN_MODE, BaseGlsl.DEPTH_TYPE, "/assets/renderer/shadowing/program.shadowing.glsl"),
-                BaseLighting.load(BaseGlsl.ONSCREEN_MODE, BaseGlsl.COLOR_TYPE, "/assets/renderer/lighting/program.lighting.glsl"),
+                BaseDebugging.load(BaseGlsl.ONSCREEN_MODE, BaseGlsl.COLOR_TYPE, "./assets/renderer/debugging/program.debugging.glsl"),
+                BaseShadowing.load(BaseGlsl.OFFSCREEN_MODE, BaseGlsl.DEPTH_TYPE, "./assets/renderer/shadowing/program.shadowing.glsl"),
+                BaseLighting.load(BaseGlsl.ONSCREEN_MODE, BaseGlsl.COLOR_TYPE, "./assets/renderer/lighting/program.lighting.glsl"),
             ]),
         ]).then((results) => {
             window.content.camera = results[0][0];
