@@ -1,0 +1,289 @@
+@keyframes indicator-rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+html,
+body {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    overflow: hidden;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+    height: 100%;
+    min-height: 100%;
+    max-height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9em;
+    font-weight: normal;
+    color: #fafafa;
+    background-color: #070807;
+    background-image: url("./resources/png/backgrounds/background320x320.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+h1,h2,h3,h4,h5,h6,p{
+    display: flex;
+    flex-direction: row;
+    box-sizing: border-box;
+    overflow: hidden;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px; 
+}
+
+.viewport {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    overflow: hidden;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+    height: 100%;
+    min-height: 100%;
+    max-height: 100%;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    z-index: 1;
+    background-color: #070807;
+}
+
+.canvas {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    overflow: hidden;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+    height: 100%;
+    min-height: 100%;
+    max-height: 100%;
+}
+
+.progress {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    overflow: hidden;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+    height: 100%;
+    min-height: 100%;
+    max-height: 100%;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    z-index: 2;
+    background-color: #070807;    
+}
+
+.indicator {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    overflow: hidden;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    width: 32px;
+    min-width: 32px;
+    max-width: 32px;
+    height: 32px;
+    min-height: 32px;
+    max-height: 32px;
+    border-radius: 32px;
+    border-top: 4px solid #ff3300;
+    border-bottom: 4px solid #ff3300;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    animation: indicator-rotation 1s linear infinite;
+}
+
+.error {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    overflow: hidden;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+    height: 100%;
+    min-height: 100%;
+    max-height: 100%;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    z-index: 3;
+    background-color: #070807;    
+}
+
+.dialog {
+    display: flex;
+    flex-direction: row;
+    box-sizing: border-box;
+    overflow: hidden;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    width: 60%;
+    min-width: 60%;
+    max-width: 60%;
+    height: 40%;
+    min-height: 40%;
+    max-height: 40%;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;    
+    box-sizing: border-box;
+    overflow: hidden;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    width: 30%;
+    min-width: 30%;
+    max-width: 30%;
+    height: 100%;
+    min-height: 100%;
+    max-height: 100%;
+    font-size: 7.0em;    
+    color: #ff3300;
+}
+.right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;    
+    box-sizing: border-box;
+    overflow: hidden;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    width: 70%;
+    min-width: 70%;
+    max-width: 70%;
+    height: 100%;
+    min-height: 100%;
+    max-height: 100%;  
+}
+
+.title {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;    
+    box-sizing: border-box;
+    overflow: hidden;
+    margin: 0px 0px 8px 0px;
+    padding: 0px 0px 0px 0px;
+    width: 80%;
+    min-width: 80%;
+    max-width: 80%;
+    font-size: 1.95em;
+    color: #ff3300;    
+}
+.message {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;    
+    box-sizing: border-box;
+    overflow: hidden;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    width: 80%;
+    min-width: 80%;
+    max-width: 80%;
+}
+
+.launcher {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    overflow: hidden;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+    height: max-content;
+    min-height: max-content;
+    max-height: max-content;
+    position: absolute;
+    bottom: 17%;
+    left: 0%;
+    z-index: 5;  
+}
+
+.button {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    overflow: hidden;
+    margin: 0px 0px 0px 0px;
+    padding: 8px 0px 8px 0px;
+    width: 192px;
+    min-width: 192px;
+    max-width: 192px;
+    height: 48px;
+    min-height: 48px;
+    max-height: 48px;
+    font-size: 1.25em;
+    font-weight: bold;
+    border-radius: 32px;
+    border: 3px solid #202020;
+    background-color: #101010;  
+    cursor: pointer;
+}
+
+.copyright {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    overflow: hidden;
+    margin: 0px 0px 0px 0px;
+    padding: 16px 0px 16px 0px;
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+    height: max-content;
+    min-height: max-content;
+    max-height: max-content;
+    text-align: center;
+    color: #303030;
+    position: absolute;
+    bottom: 0%;
+    left: 0%;
+    z-index: 4;  
+}
