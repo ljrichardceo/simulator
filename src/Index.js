@@ -737,11 +737,12 @@ export class BaseLighting {
         window.core.graphics3d.context.enable(window.core.graphics3d.context.DEPTH_TEST);
         window.core.graphics3d.context.clear(window.core.graphics3d.context.DEPTH_BUFFER_BIT | window.core.graphics3d.context.COLOR_BUFFER_BIT);
         window.core.graphics3d.context.useProgram(this._glsl.program);
-        window.core.graphics3d.context.activeTexture(window.core.graphics3d.context.TEXTURE0);
+        window.core.graphics3d.context.activeTexture(window.core.graphics3d.context.TEXTURE1);
         window.core.graphics3d.context.bindTexture(window.core.graphics3d.context.TEXTURE_2D, this._glsl.texture);
-        window.core.graphics3d.context.uniform1i(window.core.graphics3d.context.getUniformLocation(this._glsl.program, `shadow_texture`), 0);
+        window.core.graphics3d.context.uniform1i(window.core.graphics3d.context.getUniformLocation(this._glsl.program, `shadow_texture`), 1);
     }
     disable() {
+        window.core.graphics3d.context.bindTexture(window.core.graphics3d.context.TEXTURE_2D, null);
         window.core.graphics3d.context.useProgram(null);
         window.core.graphics3d.context.disable(window.core.graphics3d.context.DEPTH_TEST);
     }
@@ -753,8 +754,8 @@ export class BaseSimulator {
         window.core = {};
 
         window.core.state = {};
-        window.core.state.zoom = 24.0;
-        window.core.state.scale = 1;
+        window.core.state.zoom = 8.0;
+        window.core.state.scale = 2;
         window.core.state.width = window.innerWidth / window.core.state.scale;
         window.core.state.height = window.innerHeight / window.core.state.scale;
         window.core.state.ratio = window.core.state.width / window.core.state.height;
@@ -874,8 +875,8 @@ export class BaseSimulator {
             window.renderer.shadowing.disable();
 
 
-            window.renderer.lighting.texture = window.renderer.shadowing.texture;
             window.renderer.lighting.enable();
+            window.renderer.lighting.texture = window.renderer.shadowing.texture;
             window.content.camera.enable(window.renderer.lighting.program, 0);
             window.content.light.enable(window.renderer.lighting.program, 1);
             window.content.user.enable(window.renderer.lighting.program, 2);
