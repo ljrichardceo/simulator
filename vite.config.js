@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-    base: "/",
+    base: "/simulator/",
     build: {
         sourcemap: true
     }
